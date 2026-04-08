@@ -1,0 +1,7 @@
+{
+  "workflow_name": "preflight-pass",
+  "steps": [
+    { "id": 1, "type": "run_command", "command": "git --version" },
+    { "id": 2, "type": "run_command", "command": "python --version" }
+  ]
+}

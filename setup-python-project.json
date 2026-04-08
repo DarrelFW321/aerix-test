@@ -1,0 +1,7 @@
+{
+  "workflow_name": "setup-python-project",
+  "steps": [
+    { "action": "create file", "path": "workflow-output.txt", "content": "Workflow ran successfully" },
+    { "action": "run command", "command": "python --version" }
+  ]
+}
