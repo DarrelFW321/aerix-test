@@ -1,6 +1,0 @@
-{
-  "workflow_name": "preflight-test",
-  "steps": [
-    { "id": 1, "type": "run_command", "command": "definitely-nonexistent-cli-tool --version" }
-  ]
-}
